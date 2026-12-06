@@ -1011,7 +1011,7 @@
 /* Mobile action sizing approved 2026-11-29. */
 .food-info{gap:12px!important;padding:12px!important}.food-action-row{display:flex!important;width:100%;margin-top:auto!important;gap:0!important;justify-content:stretch!important}.food-action-row .food-badge-btn{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;white-space:nowrap!important;width:100%!important;min-height:44px!important;padding:10px 12px!important;font-size:14px!important;line-height:1.2!important;flex:1!important;box-sizing:border-box!important}.food-action-row .food-badge-btn svg{flex-shrink:0!important}.food-name{min-height:34px;overflow-wrap:anywhere}.section-header{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important;align-items:start!important}.section-header>.section-title{margin:0!important;line-height:1.35!important}.section-header>div:last-child{display:flex!important;justify-content:space-between!important;align-items:center!important;gap:12px!important;min-width:0}.section-subtitle{display:inline-flex!important;align-items:center!important;justify-content:center!important;white-space:nowrap!important;min-height:40px!important;padding:9px 16px!important;background:var(--caiky-red,#D92525)!important;color:#fff!important;border-radius:999px!important;font-size:12px!important;line-height:1.2!important;box-sizing:border-box!important;flex-shrink:0!important}.section-subtitle svg{display:none!important}.carousel-nav-arrows{margin-left:auto!important}.carousel-arrow-btn{width:36px!important;height:36px!important;flex-shrink:0!important}.food-info a.food-badge-btn{width:100%!important}.food-action-row>a{width:100%!important;display:flex!important}.pill-sub-text{overflow-wrap:anywhere}
 </style></head>
-<body class="dark-mode">
+<body>
 
   <!-- Hidden copy fallback input -->
   <textarea id="copyBuffer" style="position: absolute; left: -9999px; top: -9999px; opacity: 0;"></textarea>
@@ -1027,7 +1027,7 @@
     
     <!-- Dark / Light Theme Toggle -->
     <button class="theme-toggle" onclick="toggleTheme()" title="Alternar Modo Escuro / Claro">
-      <span id="themeIcon">☀️</span>
+      <span id="themeIcon">🌙</span>
     </button>
 
     <!-- Profile Header -->
@@ -1402,11 +1402,11 @@
       localStorage.setItem('caiky_theme', isDark ? 'dark' : 'light');
     }
 
-    // Load saved theme, default to dark
+    // Load saved theme, default to light
     (function initTheme() {
       const savedTheme = localStorage.getItem('caiky_theme');
       const icon = document.getElementById('themeIcon');
-      if (savedTheme === 'light') {
+      if (savedTheme !== 'dark') {
         document.body.classList.remove('dark-mode');
         if (icon) icon.innerText = '🌙';
       } else {

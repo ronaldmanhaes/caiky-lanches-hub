@@ -389,7 +389,7 @@
       background: rgba(0, 0, 0, 0.25);
     }
 
-    /* Variant 4: Card Avaliação Google 5 Estrelas */
+    /* Variant 4: Botão Avaliação Google */
     .pill-btn-review {
       background: var(--card-bg);
       color: var(--text-main);
@@ -931,7 +931,7 @@
 /* Mobile action sizing approved 2026-11-29. */
 .food-info{gap:12px!important;padding:12px!important}.food-action-row{display:flex!important;width:100%;margin-top:auto!important;gap:0!important;justify-content:stretch!important}.food-action-row .food-badge-btn{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;white-space:nowrap!important;width:100%!important;min-height:44px!important;padding:10px 12px!important;font-size:14px!important;line-height:1.2!important;flex:1!important;box-sizing:border-box!important}.food-action-row .food-badge-btn svg{flex-shrink:0!important}.food-name{min-height:34px;overflow-wrap:anywhere}.section-header{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important;align-items:start!important}.section-header>.section-title{margin:0!important;line-height:1.35!important}.section-header>div:last-child{display:flex!important;justify-content:space-between!important;align-items:center!important;gap:12px!important;min-width:0}.section-subtitle{display:inline-flex!important;align-items:center!important;justify-content:center!important;white-space:nowrap!important;min-height:40px!important;padding:9px 16px!important;background:var(--caiky-red,#D92525)!important;color:#fff!important;border-radius:999px!important;font-size:12px!important;line-height:1.2!important;box-sizing:border-box!important;flex-shrink:0!important}.section-subtitle svg{display:none!important}.carousel-nav-arrows{margin-left:auto!important}.carousel-arrow-btn{width:36px!important;height:36px!important;flex-shrink:0!important}.food-info a.food-badge-btn{width:100%!important}.food-action-row>a{width:100%!important;display:flex!important}.pill-sub-text{overflow-wrap:anywhere}
 </style></head>
-<body class="dark-mode"><div class="approval-nav"><a href="bios.html">← Comparar versões</a><span>VERSÃO 1 · ORIGINAL</span><div><a aria-current="true" href="v1-mesa.html">Na mesa</a><a aria-current="false" href="v1.html">Na bio</a></div></div>
+<body><div class="approval-nav"><a href="bios.html">← Comparar versões</a><span>VERSÃO 1 · ORIGINAL</span><div><a aria-current="true" href="v1-mesa.html">Na mesa</a><a aria-current="false" href="v1.html">Na bio</a></div></div>
 <!-- Hidden copy fallback input -->
 <textarea id="copyBuffer" style="position: absolute; left: -9999px; top: -9999px; opacity: 0;"></textarea>
 <!-- Toast Notification -->
@@ -959,7 +959,7 @@
 <main class="biosite-wrapper">
 <!-- Dark / Light Theme Toggle -->
 <button class="theme-toggle" onclick="toggleTheme()" title="Alternar Modo Escuro / Claro">
-<span id="themeIcon">☀️</span>
+<span id="themeIcon">🌙</span>
 </button>
 <!-- Profile Header -->
 <header class="profile-header">
@@ -1157,7 +1157,7 @@
           </button>
 </div>
 </div>
-<!-- 4. Pill: Avaliação 5 Estrelas no Google -->
+<!-- 4. Pill: Avaliação no Google -->
 <a class="pill-btn pill-btn-review" id="cardReview" href="https://search.google.com/local/writereview?placeid=ChIJs1o0yUcklgARqbLuGIj5s2k" target="_blank" rel="noopener noreferrer" aria-label="Avaliar o Caiky Lanches no Google (abre em nova aba)">
 <div class="review-top">
 <div style="display:flex; align-items:center; gap:12px;">
@@ -1190,14 +1190,6 @@
 </div>
 
 </div>
-<div class="stars-bar" id="starsBar" aria-hidden="true">
-<span class="star-btn active" data-star="1">★</span>
-<span class="star-btn active" data-star="2">★</span>
-<span class="star-btn active" data-star="3">★</span>
-<span class="star-btn active" data-star="4">★</span>
-<span class="star-btn active" data-star="5">★</span>
-</div>
-<p class="review-hint" id="reviewHint">Conte como foi sua experiência no Google.</p>
 </a>
 <!-- 5. Pill: Nossa Localização (Google Maps) -->
 <a class="pill-btn pill-btn-clean" href="https://maps.google.com/?q=Caiky+Lanches+Lagomar+Macae" id="btnLocalizacao" rel="noopener noreferrer" target="_blank">
@@ -1467,11 +1459,11 @@
       localStorage.setItem('caiky_theme', isDark ? 'dark' : 'light');
     }
 
-    // Load saved theme, default to dark
+    // Load saved theme, default to light
     (function initTheme() {
       const savedTheme = localStorage.getItem('caiky_theme');
       const icon = document.getElementById('themeIcon');
-      if (savedTheme === 'light') {
+      if (savedTheme !== 'dark') {
         document.body.classList.remove('dark-mode');
         if (icon) icon.innerText = '🌙';
       } else {
