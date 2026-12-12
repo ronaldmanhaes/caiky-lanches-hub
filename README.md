@@ -9,7 +9,7 @@ Solução completa de presença digital e experiência do cliente desenvolvida p
 Para evitar que usuários do Instagram acessem a senha do Wi-Fi ou façam avaliações sem estarem no local, a estrutura de URLs foi blindada:
 
 ### 1. 🌐 Rota Pública Raiz: Bio do Instagram & Redes Sociais
-👉 **URL:** `https://caiky-lanches-hub.pages.dev/`
+👉 **URL:** `https://caikylanches.pages.dev/`
 - **Objetivo:** Conversão direta de pedidos para novos clientes e seguidores.
 - **Conteúdo Seguro:**
   - 🍔 **Delivery / Cardápio Digital (Anota Aí)** com 1 clique.
@@ -20,7 +20,7 @@ Para evitar que usuários do Instagram acessem a senha do Wi-Fi ou façam avalia
 - **Blindagem:** ❌ **SEM** senha de Wi-Fi e ❌ **SEM** avaliação no Google.
 
 ### 2. 🏬 Rota Privada das Plaquinhas NFC: Mesas e Balcão
-👉 **URL:** `https://caiky-lanches-hub.pages.dev/hub`
+👉 **URL:** `https://caikylanches.pages.dev/hub`
 - **Objetivo:** Experiência VIP e fidelização para quem já está sentado no estabelecimento.
 - **Acesso Exclusivo:** Gravado diretamente na tag NFC e no QR Code físico das plaquinhas.
 - **Recursos Exclusivos:**
@@ -36,3 +36,6 @@ Para evitar que usuários do Instagram acessem a senha do Wi-Fi ou façam avalia
 - **Frontend:** HTML5 Semântico, CSS3 Modular (Design System Obsidian & Gourmet), Vanilla JS ultraleve.
 - **Hospedagem & CDN:** Cloudflare Pages com edge global e HTTP/3.
 - **Controle de Versão:** GitHub (`ronaldmanhaes/caiky-lanches-hub`).
+
+
+Endereço anterior preservado: https://caiky-lanches-hub.pages.dev/ (compatibilidade com links já compartilhados). Novo projeto Cloudflare Pages: `caikylanches`, publicação direta, branch `main`.
