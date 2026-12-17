@@ -24,7 +24,7 @@ Para evitar que usuários do Instagram acessem a senha do Wi-Fi ou façam avalia
 - **Objetivo:** Experiência VIP e fidelização para quem já está sentado no estabelecimento.
 - **Acesso Exclusivo:** Gravado diretamente na tag NFC e no QR Code físico das plaquinhas.
 - **Recursos Exclusivos:**
-  - 📶 **Wi-Fi 1-Toque:** Cópia instantânea da senha (`caikylanches2026`) + Modal com QR Code de conexão automática.
+  - 📶 **Wi-Fi 1-Toque:** Cópia instantânea da senha (credenciais confirmadas pelo QR enviado em 17/12/2026) + modal com QR Code da rede **Caiky Lanches 5G**.
   - ⭐ **Avalie no Google (5 Estrelas):** Avaliação legítima de quem já está consumindo no local.
   - 🍔 **Cardápio Digital:** Consulta rápida na mesa.
   - 💬 **WhatsApp:** Suporte e pedidos adicionais.
